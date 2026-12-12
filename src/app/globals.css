@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #141414;
+  --foreground: #ece8df;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --breakpoint-3xl: 1800px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-funnel-sans);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 400;
+}
+
+@utility font-funnel-light {
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 300;
+}
+
+@utility font-funnel-regular {
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 400;
+}
+
+@utility font-funnel-medium {
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 500;
+}
+
+@utility font-funnel-semibold {
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 600;
+}
+
+@utility font-funnel-bold {
+  font-family: var(--font-funnel-sans), sans-serif;
+  font-weight: 700;
+}
